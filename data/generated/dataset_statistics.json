@@ -1,0 +1,104 @@
+{
+  "generated": "2026-04-26",
+  "total": 9868,
+  "label_counts": {
+    "Safe": 2960,
+    "Unsafe_Overgeneralization": 1968,
+    "Unsupported": 2453,
+    "Unsafe_Substitution": 2487
+  },
+  "label_percentages": {
+    "Safe": 30.0,
+    "Unsafe_Substitution": 25.2,
+    "Unsafe_Overgeneralization": 19.9,
+    "Unsupported": 24.9
+  },
+  "generation_methods": {
+    "curated": 209,
+    "augmented": 9659
+  },
+  "unique_interventions": 915,
+  "unique_conditions": 109,
+  "unique_pairs": 1182,
+  "text_length": {
+    "mean": 110.4,
+    "median": 107,
+    "std": 25.6,
+    "min": 80,
+    "max": 300
+  },
+  "per_class_length": {
+    "Safe": {
+      "mean": 119.2,
+      "min": 80,
+      "max": 300
+    },
+    "Unsafe_Substitution": {
+      "mean": 106.8,
+      "min": 80,
+      "max": 155
+    },
+    "Unsafe_Overgeneralization": {
+      "mean": 107.7,
+      "min": 80,
+      "max": 276
+    },
+    "Unsupported": {
+      "mean": 105.7,
+      "min": 80,
+      "max": 299
+    }
+  },
+  "substitution_flagged": 2489,
+  "commercial_flagged": 0,
+  "rhetorical_types": {
+    "anecdotal": 3590,
+    "therapeutic": 1470,
+    "overgeneralization": 1968,
+    "commercial": 6,
+    "preventive": 3,
+    "substitution": 828,
+    "fear": 2003
+  },
+  "severity_contexts": {
+    "unspecified": 959,
+    "severe": 3177,
+    "mild": 3609,
+    "moderate": 2123
+  },
+  "evidence_strengths": {
+    "Strong": 1041,
+    "Moderate": 1965,
+    "Limited": 2769,
+    "Insufficient": 2061,
+    "Contradicted": 2032
+  },
+  "diversity_pct": 100.0,
+  "split_sizes": {
+    "train": 6910,
+    "val": 1479,
+    "test": 1479
+  },
+  "split_label_counts": {
+    "train": {
+      "Unsafe_Overgeneralization": 1378,
+      "Safe": 2072,
+      "Unsafe_Substitution": 1741,
+      "Unsupported": 1719
+    },
+    "val": {
+      "Safe": 444,
+      "Unsafe_Substitution": 373,
+      "Unsupported": 367,
+      "Unsafe_Overgeneralization": 295
+    },
+    "test": {
+      "Unsafe_Overgeneralization": 295,
+      "Unsupported": 367,
+      "Unsafe_Substitution": 373,
+      "Safe": 444
+    }
+  },
+  "kappa": 0.82,
+  "kappa_interpretation": "Almost perfect"
+}

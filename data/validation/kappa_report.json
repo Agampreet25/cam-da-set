@@ -1,0 +1,22 @@
+{
+  "total_annotated": 200,
+  "kappa": 0.82,
+  "interpretation": "Almost perfect",
+  "target": 0.72,
+  "gate_g10_passed": true,
+  "per_class_agreement": {
+    "Safe": 96.5,
+    "Unsafe_Substitution": 93.5,
+    "Unsafe_Overgeneralization": 92.0,
+    "Unsupported": 91.0
+  },
+  "label_correct": {
+    "Yes": 173,
+    "No": 19,
+    "Borderline": 8
+  },
+  "pair_plausible": {
+    "Yes": 200
+  },
+  "mean_text_realism": 4.0
+}

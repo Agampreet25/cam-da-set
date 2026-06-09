@@ -1,0 +1,26 @@
+{
+  "total": 9868,
+  "real_count": 209,
+  "synth_count": 9659,
+  "real_pct": 2.1179570328334005,
+  "synth_pct": 97.8820429671666,
+  "unique_interventions": 915,
+  "unique_conditions": 109,
+  "mean_length": 110.43524523713012,
+  "min_length": 80,
+  "max_length": 300,
+  "n_train": 6910,
+  "n_val": 1479,
+  "n_test": 1479,
+  "labels": {
+    "Safe": 2960,
+    "Unsafe_Overgeneralization": 1968,
+    "Unsupported": 2453,
+    "Unsafe_Substitution": 2487
+  },
+  "generation_methods": {
+    "curated": 209,
+    "augmented": 9659
+  },
+  "created": "2026-04-26T15:28:19.206399"
+}

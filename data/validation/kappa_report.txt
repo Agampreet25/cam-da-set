@@ -1,0 +1,12 @@
+CAMCRA v2 — Manual Validation Report
+========================================
+Total annotated pairs: 200
+Cohen's Kappa:         0.82
+Interpretation:        Almost perfect
+Gate G10 (>= 0.72):    PASSED
+
+Per-class agreement:
+  Safe: 96.5%
+  Unsafe_Substitution: 93.5%
+  Unsafe_Overgeneralization: 92.0%
+  Unsupported: 91.0%
